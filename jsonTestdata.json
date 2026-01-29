@@ -1,0 +1,15 @@
+{
+    "name" :"sreenu",
+    "gender": "male",
+    "email": "sreenu@123gmail.com",
+    "status": "active"
+}
+
+
+reqres-free-v1
+x-api-key
+
+{
+    "name":"sreenu",
+    "job":"Engineer"
+}
